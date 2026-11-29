@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-28T23:14:26.335Z",
+  "generatedAt": "2026-11-29T03:52:31.114Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
-    "remoteok": 32,
+    "remoteok": 36,
     "remotive": 7,
     "jobicy": 48,
-    "arbeitnow": 7
+    "arbeitnow": 6
   },
-  "count": 94,
+  "count": 97,
   "jobs": [
     {
       "id": "arbeitnow-remote-principal-senior-clinical-data-scientist-400100",
@@ -474,18 +474,6 @@
       "postedAt": 1795871567000
     },
     {
-      "id": "arbeitnow-remote-sr-regional-sales-manager-public-sector-eu-425971",
-      "title": "Sr Regional Sales Manager, Public Sector (EU)",
-      "company": "Minio",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/minio/remote-sr-regional-sales-manager-public-sector-eu-425971",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1795870523000
-    },
-    {
       "id": "jobicy-164652",
       "title": "Full Stack Engineer",
       "company": "Scopely",
@@ -716,6 +704,97 @@
       "salaryMax": null,
       "salaryCurrency": "USD",
       "postedAt": 1795843520000
+    },
+    {
+      "id": "remoteok-1138244",
+      "title": "Senior Solution Engineer",
+      "company": "Snowflake",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1795837239000
+    },
+    {
+      "id": "remoteok-1138239",
+      "title": "Senior Software Engineer, Cloud Networking",
+      "company": "Vultr",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1795831247000
+    },
+    {
+      "id": "remoteok-1138238",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+      "company": "Truelogic Software",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1795830041000
+    },
+    {
+      "id": "remoteok-1138237",
+      "title": "Senior Data Engineer - Real Estate",
+      "company": "Truelogic Software",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1795828838000
+    },
+    {
+      "id": "remoteok-1138236",
+      "title": "Senior Data Engineer - Real Estate - Brazil",
+      "company": "Truelogic Software",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1795827648000
+    },
+    {
+      "id": "remoteok-1138233",
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+      "company": "TRM Labs",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 85770,
+      "salaryMax": 168333,
+      "salaryCurrency": "USD",
+      "postedAt": 1795824044000
+    },
+    {
+      "id": "remoteok-1138232",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1795822834000
     },
     {
       "id": "remoteok-1138229",
@@ -1093,45 +1172,6 @@
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "postedAt": 1795609230000
-    },
-    {
-      "id": "remoteok-1138124",
-      "title": "North America Alliance and Partnerships Director (Remote)",
-      "company": "Vendavo",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-north-america-alliance-and-partnerships-director-remote-vendavo-1138124",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1795602029000
-    },
-    {
-      "id": "remoteok-1138123",
-      "title": "Alliance Manager III, Public Sector (R-20221)",
-      "company": "Dun & Bradstreet",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-alliance-manager-iii-public-sector-r-20221-dun-bradstreet-1138123",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 161600,
-      "salaryMax": 271500,
-      "salaryCurrency": "USD",
-      "postedAt": 1795602026000
-    },
-    {
-      "id": "remoteok-1138121",
-      "title": "Associate Director of Field Marketing - Quality Cloud - Europe",
-      "company": "Veeva Systems",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-director-of-field-marketing-quality-cloud-europe-veeva-systems-1138121",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1795600826000
     },
     {
       "id": "remotive-2091179",
