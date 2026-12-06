@@ -1,14 +1,92 @@
 {
-  "generatedAt": "2026-12-05T18:34:55.863Z",
+  "generatedAt": "2026-12-06T00:43:49.451Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
     "remoteok": 34,
     "remotive": 7,
-    "jobicy": 37,
-    "arbeitnow": 7
+    "jobicy": 39,
+    "arbeitnow": 6
   },
-  "count": 85,
+  "count": 86,
   "jobs": [
+    {
+      "id": "jobicy-167590",
+      "title": "Information Security Engineer",
+      "company": "Zscaler",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167590-information-security-engineer-3",
+      "setup": "wfh",
+      "location": "Costa Rica",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CRC",
+      "postedAt": 1796490677000
+    },
+    {
+      "id": "jobicy-167586",
+      "title": "Software Engineer in Hardware Infrastructure Observability",
+      "company": "Nebius",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2",
+      "setup": "wfh",
+      "location": "Europe",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1796490636000
+    },
+    {
+      "id": "jobicy-167581",
+      "title": "Senior Rust Developer",
+      "company": "Workato",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167581-senior-rust-developer-2",
+      "setup": "wfh",
+      "location": "Germany",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1796490606000
+    },
+    {
+      "id": "jobicy-167582",
+      "title": "Senior Backend Software Engineer (Build Ecosystem team)",
+      "company": "Nebius",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167582-senior-backend-software-engineer-build-ecosystem-team",
+      "setup": "wfh",
+      "location": "Europe",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1796490602000
+    },
+    {
+      "id": "jobicy-167580",
+      "title": "Technical Support Engineer",
+      "company": "Tenable",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167580-technical-support-engineer-11",
+      "setup": "wfh",
+      "location": "South Korea",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1796490599000
+    },
+    {
+      "id": "jobicy-167578",
+      "title": "Senior ICT Technician",
+      "company": "Nabu Casa",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167578-senior-ict-technician",
+      "setup": "wfh",
+      "location": "Europe",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "EUR",
+      "postedAt": 1796490595000
+    },
     {
       "id": "arbeitnow-remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
       "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
@@ -434,18 +512,6 @@
       "postedAt": 1796452300000
     },
     {
-      "id": "arbeitnow-remote-senior-sales-executive-mwd-software-as-a-service-439182",
-      "title": "🔥Senior Sales Executive (m|w|d) Software as a Service",
-      "company": "ANGEHEUERT GmbH",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-439182",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1796452295000
-    },
-    {
       "id": "jobicy-165209",
       "title": "Senior Software Engineer (Java)",
       "company": "Binance",
@@ -511,58 +577,6 @@
       "postedAt": 1796440173000
     },
     {
-      "id": "jobicy-158985",
-      "title": "Staff Software Engineer, Firefox Enterprise",
-      "company": "Mozilla",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/158985-staff-software-engineer-firefox-enterprise",
-      "setup": "wfh",
-      "location": "Germany",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "EUR",
-      "postedAt": 1796440166000
-    },
-    {
-      "id": "jobicy-158982",
-      "title": "English to Maltese Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content",
-      "setup": "wfh",
-      "location": "Anywhere",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "postedAt": 1796440164000
-    },
-    {
-      "id": "jobicy-159000",
-      "title": "Hydrus - Session Director - Portuguese (BR) - V2",
-      "company": "Welo Global",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/159000-hydrus-session-director-portuguese-br-v2",
-      "setup": "wfh",
-      "location": "Brazil",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "postedAt": 1796440156000
-    },
-    {
-      "id": "jobicy-158996",
-      "title": "Cloud Operations Engineer",
-      "company": "Varicent",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/158996-cloud-operations-engineer-3",
-      "setup": "wfh",
-      "location": "Mexico",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "MXN",
-      "postedAt": 1796440149000
-    },
-    {
       "id": "arbeitnow-remote-senior-solutions-architect-nl-474938",
       "title": "Senior Solutions Architect - NL",
       "company": "gitlab",
@@ -573,6 +587,19 @@
       "salaryMin": null,
       "salaryMax": null,
       "postedAt": 1796432123000
+    },
+    {
+      "id": "remoteok-1138582",
+      "title": "Collaborative Physician Mississippi",
+      "company": "Advantmed",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1796428807000
     },
     {
       "id": "remoteok-1138574",
@@ -1002,19 +1029,6 @@
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "postedAt": 1796214026000
-    },
-    {
-      "id": "remoteok-1138450",
-      "title": "Future Opportunities â Design, Engineering, Product Strategy & Delivery",
-      "company": "TXI Digital",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1796212837000
     },
     {
       "id": "remotive-2091165",
