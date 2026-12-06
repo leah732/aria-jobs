@@ -1,37 +1,49 @@
 {
-  "generatedAt": "2026-12-06T17:23:22.825Z",
+  "generatedAt": "2026-12-06T23:30:57.473Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
     "remoteok": 42,
     "remotive": 7,
-    "jobicy": 50,
-    "arbeitnow": 10
+    "jobicy": 52,
+    "arbeitnow": 6
   },
-  "count": 109,
+  "count": 107,
   "jobs": [
     {
-      "id": "arbeitnow-remote-security-engineer-schoppingen-34922",
-      "title": "Security Engineer (m/w/d)",
-      "company": "shopware AG",
+      "id": "arbeitnow-remote-regional-sales-director-france-328837",
+      "title": "Regional Sales Director - France",
+      "company": "gitlab",
       "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-security-engineer-schoppingen-34922",
+      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-regional-sales-director-france-328837",
       "setup": "wfh",
       "location": "Remote — check the listing for PH eligibility",
       "salaryMin": null,
       "salaryMax": null,
-      "postedAt": 1796571078000
+      "postedAt": 1796594124000
     },
     {
-      "id": "arbeitnow-remote-security-engineering-lead-schoppingen-62767",
-      "title": "Security Engineering Lead (m/w/d)",
-      "company": "shopware AG",
+      "id": "arbeitnow-remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
+      "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
+      "company": "Constructor",
       "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-security-engineering-lead-schoppingen-62767",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
       "setup": "wfh",
       "location": "Remote — check the listing for PH eligibility",
       "salaryMin": null,
       "salaryMax": null,
-      "postedAt": 1796571078000
+      "postedAt": 1796593221000
+    },
+    {
+      "id": "arbeitnow-remote-werkstudentin-ai-automatisierung-business-development-berlin-142649",
+      "title": "Remote Werkstudent:in AI, Automatisierung & Business Development (m/w/d)",
+      "company": "Turnover Recruitment GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/turnover-recruitment-gmbh/remote-werkstudentin-ai-automatisierung-business-development-berlin-142649",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1796589055000
     },
     {
       "id": "arbeitnow-remote-principal-test-engineer-cambridge-399523",
@@ -46,16 +58,56 @@
       "postedAt": 1796571072000
     },
     {
-      "id": "arbeitnow-ai-engineer-full-stack-developer-berlin-423233",
-      "title": "AI Engineer / Full-Stack Developer (m/w/d)",
-      "company": "Tim&Co",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/timco/ai-engineer-full-stack-developer-berlin-423233",
+      "id": "jobicy-167782",
+      "title": "Solutions Architect",
+      "company": "SolarWinds",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167782-solutions-architect-6",
       "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
+      "location": "Belgium",
       "salaryMin": null,
       "salaryMax": null,
-      "postedAt": 1796571054000
+      "salaryCurrency": "USD",
+      "postedAt": 1796569357000
+    },
+    {
+      "id": "jobicy-167781",
+      "title": "Site Reliability Engineer (Forward Deployed)",
+      "company": "Teleport",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
+      "setup": "wfh",
+      "location": "UK,  USA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1796569342000
+    },
+    {
+      "id": "jobicy-167779",
+      "title": "Technical Support Engineer (L1/Frontline Support), APAC",
+      "company": "Databento",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167779-technical-support-engineer-l1-frontline-support-apac",
+      "setup": "wfh",
+      "location": "China,  Hong Kong,  Japan,  Malaysia,  Singapore,  South Korea",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1796569322000
+    },
+    {
+      "id": "jobicy-167777",
+      "title": "Senior Backend Engineer",
+      "company": "Teleport",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
+      "setup": "wfh",
+      "location": "UK,  USA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1796569316000
     },
     {
       "id": "arbeitnow-directrice-ou-directeur-general-et-creations-mode-international-bordeaux-251704",
@@ -68,42 +120,6 @@
       "salaryMin": null,
       "salaryMax": null,
       "postedAt": 1796569262000
-    },
-    {
-      "id": "arbeitnow-remote-practice-lead-public-sector-karlsruhe-19562",
-      "title": "Practice Lead Public Sector (m/w/d)",
-      "company": "virtual7 GmbH",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-practice-lead-public-sector-karlsruhe-19562",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1796560284000
-    },
-    {
-      "id": "arbeitnow-remote-strategic-account-manager-public-sector-karlsruhe-98021",
-      "title": "Strategic Account Manager Public Sector (m/w/d)",
-      "company": "virtual7 GmbH",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-98021",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1796560284000
-    },
-    {
-      "id": "arbeitnow-freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
-      "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
-      "company": "Time to hire",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1796553056000
     },
     {
       "id": "jobicy-167767",
@@ -730,32 +746,6 @@
       "postedAt": 1796531122000
     },
     {
-      "id": "jobicy-167662",
-      "title": "Director of Operations - California",
-      "company": "Waymark",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167662-director-of-operations-california",
-      "setup": "wfh",
-      "location": "USA",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "postedAt": 1796530938000
-    },
-    {
-      "id": "jobicy-167655",
-      "title": "Security Compliance Lead",
-      "company": "Plaid",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167655-security-compliance-lead",
-      "setup": "wfh",
-      "location": "USA",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "postedAt": 1796530921000
-    },
-    {
       "id": "remoteok-1138629",
       "title": "QA Lead, AI Quality Engineering",
       "company": "Urrly",
@@ -961,18 +951,6 @@
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "postedAt": 1796439612000
-    },
-    {
-      "id": "arbeitnow-remote-senior-solutions-architect-nl-474938",
-      "title": "Senior Solutions Architect - NL",
-      "company": "gitlab",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-senior-solutions-architect-nl-474938",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1796432123000
     },
     {
       "id": "remoteok-1138582",
@@ -1235,19 +1213,6 @@
       "postedAt": 1796281208000
     },
     {
-      "id": "remoteok-1138498",
-      "title": "Senior Mainframe Systems Programmer - Network",
-      "company": "Ensono",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-mainframe-systems-programmer-network-ensono-1138498",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1796278807000
-    },
-    {
       "id": "remoteok-1138497",
       "title": "AI Marketer",
       "company": "Sermo",
@@ -1324,6 +1289,19 @@
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "postedAt": 1796264421000
+    },
+    {
+      "id": "remoteok-1138483",
+      "title": "Senior iOS Engineer, Core Engagement",
+      "company": "Raya",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1796262022000
     },
     {
       "id": "remotive-2091165",
