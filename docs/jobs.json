@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-16T18:11:30.689Z",
+  "generatedAt": "2026-12-17T00:27:43.701Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
-    "remoteok": 33,
+    "remoteok": 31,
     "remotive": 5,
-    "jobicy": 47,
-    "arbeitnow": 8
+    "jobicy": 46,
+    "arbeitnow": 6
   },
-  "count": 93,
+  "count": 88,
   "jobs": [
+    {
+      "id": "arbeitnow-remote-senior-data-engineer-berlin-449540",
+      "title": "Senior Data Engineer (w/m/d) - Berlin",
+      "company": "Arsipa GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797456704000
+    },
     {
       "id": "arbeitnow-devops-engineer-munich-345668",
       "title": "DevOps Engineer (m/w/d)",
@@ -46,6 +58,58 @@
       "postedAt": 1797435051000
     },
     {
+      "id": "jobicy-169497",
+      "title": "Senior Director, Product Security",
+      "company": "1Password",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169497-senior-director-product-security",
+      "setup": "wfh",
+      "location": "Canada,  USA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1797434659000
+    },
+    {
+      "id": "jobicy-169491",
+      "title": "Client Experience Director",
+      "company": "Attain Talent",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169491-client-experience-director",
+      "setup": "wfh",
+      "location": "USA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1797434623000
+    },
+    {
+      "id": "jobicy-169489",
+      "title": "Director, Enterprise and Strategic Implementation",
+      "company": "Motive",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation",
+      "setup": "wfh",
+      "location": "USA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1797434619000
+    },
+    {
+      "id": "jobicy-169486",
+      "title": "Senior Developer, Device Trust",
+      "company": "1Password",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
+      "setup": "wfh",
+      "location": "Canada,  USA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "USD",
+      "postedAt": 1797434612000
+    },
+    {
       "id": "arbeitnow-senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
       "title": "Senior Solution Engineer Enterprise & Workplace Systems (22188 / 30-40%)",
       "company": "IQ Plus AG",
@@ -56,30 +120,6 @@
       "salaryMin": null,
       "salaryMax": null,
       "postedAt": 1797433273000
-    },
-    {
-      "id": "arbeitnow-devops-engineer-munich-354506",
-      "title": "DevOps Engineer (m/f/d)",
-      "company": "Alphapet Ventures GmbH",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797429642000
-    },
-    {
-      "id": "arbeitnow-remote-director-public-sector-uki-86188",
-      "title": "Director, Public Sector – UK&I",
-      "company": "veeamsoftware",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-director-public-sector-uki-86188",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797425724000
     },
     {
       "id": "arbeitnow-data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
@@ -393,18 +433,6 @@
       "postedAt": 1797415018000
     },
     {
-      "id": "arbeitnow-remote-major-account-executive-netherlands-public-sector-190325",
-      "title": "Major Account Executive, Netherlands Public Sector",
-      "company": "gitlab",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-major-account-executive-netherlands-public-sector-190325",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797414925000
-    },
-    {
       "id": "jobicy-169368",
       "title": "Systems Engineer - Mission Performance",
       "company": "Reliable Robotics Corporation",
@@ -652,71 +680,6 @@
       "postedAt": 1797414383000
     },
     {
-      "id": "jobicy-169315",
-      "title": "Forward Deployed Engineer, AI Adoption Acceleration",
-      "company": "Kong Inc.",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169315-forward-deployed-engineer-ai-adoption-acceleration",
-      "setup": "wfh",
-      "location": "UK",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "postedAt": 1797414007000
-    },
-    {
-      "id": "jobicy-169309",
-      "title": "Data Platform & Product Analytics Engineer",
-      "company": "Animoca Brands Limited",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169309-data-platform-product-analytics-engineer",
-      "setup": "wfh",
-      "location": "Hong Kong",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "postedAt": 1797413939000
-    },
-    {
-      "id": "jobicy-169307",
-      "title": "Senior Full-stack Engineer (Java/Go) - Media (Mexico)",
-      "company": "Truelogic",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169307-senior-full-stack-engineer-java-go-media-mexico",
-      "setup": "wfh",
-      "location": "Mexico",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "postedAt": 1797413937000
-    },
-    {
-      "id": "jobicy-169306",
-      "title": "Sales Engineer (UK)",
-      "company": "UpGuard",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169306-sales-engineer-uk-4",
-      "setup": "wfh",
-      "location": "UK",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "GBP",
-      "postedAt": 1797413934000
-    },
-    {
-      "id": "jobicy-169305",
-      "title": "Enterprise Sales Engineer - Italy",
-      "company": "Datadog",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169305-enterprise-sales-engineer-italy",
-      "setup": "wfh",
-      "location": "Italy",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "postedAt": 1797413899000
-    },
-    {
       "id": "remoteok-1139015",
       "title": "Staff Engineer AI Native Commerce",
       "company": "Reign",
@@ -806,19 +769,6 @@
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "postedAt": 1797304820000
-    },
-    {
-      "id": "remoteok-1138974",
-      "title": "Engineering - Internal AI Transformation",
-      "company": "ElevenLabs",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797303620000
     },
     {
       "id": "remoteok-1138972",
@@ -1132,19 +1082,6 @@
       "salaryMax": 178000,
       "salaryCurrency": "USD",
       "postedAt": 1796916017000
-    },
-    {
-      "id": "remoteok-1138844",
-      "title": "Senior Security AI Solutions Engineer",
-      "company": "The Nielsen Company",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 95150,
-      "salaryMax": 158510,
-      "salaryCurrency": "USD",
-      "postedAt": 1796878817000
     },
     {
       "id": "remoteok-1138839",
