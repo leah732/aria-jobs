@@ -1,14 +1,50 @@
 {
-  "generatedAt": "2026-12-17T22:38:37.409Z",
+  "generatedAt": "2026-12-18T01:54:12.032Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
     "remoteok": 30,
     "remotive": 5,
     "jobicy": 36,
-    "arbeitnow": 7
+    "arbeitnow": 6
   },
-  "count": 78,
+  "count": 77,
   "jobs": [
+    {
+      "id": "arbeitnow-remote-technical-program-manager-software-63170",
+      "title": "Technical Program Manager, Software",
+      "company": "Swarmaero",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797554423000
+    },
+    {
+      "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-27639",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-27639",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797544291000
+    },
+    {
+      "id": "arbeitnow-remote-ai-product-engineer-85443",
+      "title": "AI Product Engineer",
+      "company": "Finary",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797543622000
+    },
     {
       "id": "arbeitnow-praktikantin-ai-automation-operations-berlin-380283",
       "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
@@ -44,30 +80,6 @@
       "salaryMin": null,
       "salaryMax": null,
       "postedAt": 1797521470000
-    },
-    {
-      "id": "arbeitnow-technical-lead-head-of-engineering-london-247862",
-      "title": "Technical Lead / Head of Engineering",
-      "company": "GP Triage",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-247862",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797517894000
-    },
-    {
-      "id": "arbeitnow-ai-specialist-berlin-356104",
-      "title": "AI Specialist (m/w/d)",
-      "company": "Loopario GmbH",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/loopario-gmbh/ai-specialist-berlin-356104",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797516083000
     },
     {
       "id": "jobicy-169670",
@@ -250,18 +262,6 @@
       "salaryMax": null,
       "salaryCurrency": "USD",
       "postedAt": 1797515492000
-    },
-    {
-      "id": "arbeitnow-remote-data-engineering-manager-berlin-220154",
-      "title": "Data Engineering Manager",
-      "company": "All Your BI",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797511884000
     },
     {
       "id": "jobicy-169628",
@@ -548,18 +548,6 @@
       "salaryMax": null,
       "salaryCurrency": "USD",
       "postedAt": 1797502671000
-    },
-    {
-      "id": "arbeitnow-remote-sales-engineer-dach-region-switzerland-482925",
-      "title": "Sales Engineer (DACH Region)",
-      "company": "Fortanix",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/fortanix/remote-sales-engineer-dach-region-switzerland-482925",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797488419000
     },
     {
       "id": "remoteok-1139062",
