@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-19T17:47:39.570Z",
+  "generatedAt": "2026-12-19T20:47:52.047Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
     "remoteok": 36,
     "remotive": 5,
     "jobicy": 42,
-    "arbeitnow": 16
+    "arbeitnow": 17
   },
-  "count": 99,
+  "count": 100,
   "jobs": [
+    {
+      "id": "arbeitnow-remote-senior-design-engineer-aec-data-centers-273843",
+      "title": "Senior Design Engineer, AEC (Data Centers)",
+      "company": "Build",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797705614000
+    },
     {
       "id": "jobicy-170043",
       "title": "Senior Software Engineer (Mobile)",
