@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-19T20:47:52.047Z",
+  "generatedAt": "2026-12-19T23:41:11.166Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
     "remoteok": 36,
     "remotive": 5,
     "jobicy": 42,
-    "arbeitnow": 17
+    "arbeitnow": 18
   },
-  "count": 100,
+  "count": 101,
   "jobs": [
+    {
+      "id": "arbeitnow-remote-principal-data-engineer-95791",
+      "title": "Principal Data Engineer",
+      "company": "Baringa",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797717327000
+    },
+    {
+      "id": "arbeitnow-geschaftsfuhrung-berlin-336233",
+      "title": "Geschäftsführung",
+      "company": "Naturschule Deutschland e.V.",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797713239000
+    },
     {
       "id": "arbeitnow-remote-senior-design-engineer-aec-data-centers-273843",
       "title": "Senior Design Engineer, AEC (Data Centers)",
@@ -59,18 +83,6 @@
       "salaryMax": null,
       "salaryCurrency": "USD",
       "postedAt": 1797683878000
-    },
-    {
-      "id": "arbeitnow-geschaftsfuhrung-berlin-336233",
-      "title": "Geschäftsführung",
-      "company": "Naturschule Deutschland e.V.",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797683445000
     },
     {
       "id": "jobicy-170033",
