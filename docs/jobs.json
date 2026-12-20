@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-19T23:41:11.166Z",
+  "generatedAt": "2026-12-20T03:16:08.892Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
-    "remoteok": 36,
+    "remoteok": 35,
     "remotive": 5,
     "jobicy": 42,
-    "arbeitnow": 18
+    "arbeitnow": 19
   },
   "count": 101,
   "jobs": [
+    {
+      "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "company": "ElevenLabs",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797727218000
+    },
+    {
+      "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "company": "ElevenLabs",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797727218000
+    },
     {
       "id": "arbeitnow-remote-principal-data-engineer-95791",
       "title": "Principal Data Engineer",
@@ -760,16 +784,30 @@
       "postedAt": 1797648639000
     },
     {
-      "id": "arbeitnow-business-information-security-officer-biso-a-zurich-288115",
-      "title": "Business Information Security Officer (a)",
-      "company": "cyberunity AG",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
+      "id": "remoteok-1139245",
+      "title": "Director of M&A Accounting and Integration",
+      "company": "Karman Space & Defense",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ma-accounting-and-integration-karman-space-defense-1139245",
       "setup": "wfh",
       "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797614245000
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797638437000
+    },
+    {
+      "id": "remoteok-1139244",
+      "title": "Advanced Support Lead",
+      "company": "Cloudbeds",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797638423000
     },
     {
       "id": "remoteok-1139237",
@@ -1199,45 +1237,6 @@
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "postedAt": 1797321622000
-    },
-    {
-      "id": "remoteok-1138975",
-      "title": "Public Sector Partnerships - US",
-      "company": "ElevenLabs",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797304820000
-    },
-    {
-      "id": "remoteok-1138972",
-      "title": "Safety Engineer (Backend Leaning)",
-      "company": "ElevenLabs",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797302421000
-    },
-    {
-      "id": "remoteok-1138965",
-      "title": "Splunk SOAR Engineer II",
-      "company": "UV Cyber",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 110000,
-      "salaryMax": 120000,
-      "salaryCurrency": "USD",
-      "postedAt": 1797294023000
     },
     {
       "id": "remotive-2069746",
