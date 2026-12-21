@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-20T23:00:04.533Z",
+  "generatedAt": "2026-12-21T01:56:50.606Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
-    "remoteok": 36,
+    "remoteok": 38,
     "remotive": 6,
     "jobicy": 46,
-    "arbeitnow": 6
+    "arbeitnow": 8
   },
-  "count": 94,
+  "count": 98,
   "jobs": [
+    {
+      "id": "arbeitnow-engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "company": "notara GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797807641000
+    },
+    {
+      "id": "arbeitnow-junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "company": "notara GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797807641000
+    },
     {
       "id": "arbeitnow-ai-engineer-berlin-87342",
       "title": "AI Engineer (m/w/d)",
@@ -680,6 +704,58 @@
       "postedAt": 1797748289000
     },
     {
+      "id": "remoteok-1139298",
+      "title": "Backend Engineer III, User Safety",
+      "company": "Reddit",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797729607000
+    },
+    {
+      "id": "remoteok-1139297",
+      "title": "Engineering Manager - Performance & Reliability",
+      "company": "Feedzai",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797728412000
+    },
+    {
+      "id": "remoteok-1139295",
+      "title": "Senior Engineering Manager, GitLab Delivery",
+      "company": "GitLab",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797726006000
+    },
+    {
+      "id": "remoteok-1139294",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "company": "GitLab",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797724808000
+    },
+    {
       "id": "remoteok-1139284",
       "title": "Pre-Sales Legal Engineer - GLLF",
       "company": "Thomson Reuters",
@@ -1134,32 +1210,6 @@
       "salaryMax": 155000,
       "salaryCurrency": "USD",
       "postedAt": 1797398407000
-    },
-    {
-      "id": "remoteok-1139028",
-      "title": "Senior Sales Engineer - Atlanta, GA",
-      "company": "Saviynt",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 180000,
-      "salaryMax": 210000,
-      "salaryCurrency": "USD",
-      "postedAt": 1797392406000
-    },
-    {
-      "id": "remoteok-1139021",
-      "title": "Senior Sales Engineer - Ohio",
-      "company": "Saviynt",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 180000,
-      "salaryMax": 210000,
-      "salaryCurrency": "USD",
-      "postedAt": 1797384007000
     },
     {
       "id": "remotive-2069746",
