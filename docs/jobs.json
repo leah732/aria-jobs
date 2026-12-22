@@ -1,14 +1,86 @@
 {
-  "generatedAt": "2026-12-22T15:12:07.232Z",
+  "generatedAt": "2026-12-22T20:56:29.353Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
-    "remoteok": 43,
+    "remoteok": 44,
     "remotive": 6,
     "jobicy": 45,
-    "arbeitnow": 10
+    "arbeitnow": 14
   },
-  "count": 104,
+  "count": 109,
   "jobs": [
+    {
+      "id": "arbeitnow-remote-senior-network-engineer-bonn-425082",
+      "title": "Senior Network Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-425082",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797964292000
+    },
+    {
+      "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-486301",
+      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+      "company": "virtual7 GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797964292000
+    },
+    {
+      "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-218839",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797964292000
+    },
+    {
+      "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-431349",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-431349",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797964290000
+    },
+    {
+      "id": "arbeitnow-senior-product-engineer-berlin-374719",
+      "title": "Senior Product Engineer",
+      "company": "sustaind GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797949836000
+    },
+    {
+      "id": "arbeitnow-senior-devops-engineer-berlin-487024",
+      "title": "Senior DevOps Engineer",
+      "company": "sustaind GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797949835000
+    },
     {
       "id": "arbeitnow-remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
       "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
@@ -20,18 +92,6 @@
       "salaryMin": null,
       "salaryMax": null,
       "postedAt": 1797943901000
-    },
-    {
-      "id": "arbeitnow-senior-account-executive-remote-germany-104752",
-      "title": "Senior Account Executive | Remote",
-      "company": "360Dialog Gmbh",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/360dialog-gmbh/senior-account-executive-remote-germany-104752",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797942018000
     },
     {
       "id": "jobicy-170511",
@@ -110,18 +170,6 @@
       "salaryMax": null,
       "salaryCurrency": "USD",
       "postedAt": 1797939153000
-    },
-    {
-      "id": "arbeitnow-senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
-      "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote",
-      "company": "Aroundhome",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797939088000
     },
     {
       "id": "jobicy-170491",
@@ -679,6 +727,19 @@
       "postedAt": 1797902416000
     },
     {
+      "id": "remoteok-1139374",
+      "title": "Manager, Customer Reliability Engineering",
+      "company": "Vultr",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-customer-reliability-engineering-vultr-1139374",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797883207000
+    },
+    {
       "id": "arbeitnow-senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
       "title": "Senior Scrum Master – IAM / BizDevOps (22193 / 60%)",
       "company": "IQ Plus AG",
@@ -713,6 +774,32 @@
       "salaryMin": null,
       "salaryMax": null,
       "postedAt": 1797877857000
+    },
+    {
+      "id": "remoteok-1139369",
+      "title": "Frontend Engineer",
+      "company": "Airalo",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 72400,
+      "salaryMax": 108600,
+      "salaryCurrency": "USD",
+      "postedAt": 1797874807000
+    },
+    {
+      "id": "remoteok-1139366",
+      "title": "Incident Response Analyst",
+      "company": "UV Cyber",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 120000,
+      "salaryMax": 140000,
+      "salaryCurrency": "USD",
+      "postedAt": 1797870006000
     },
     {
       "id": "remoteok-1139357",
@@ -1260,32 +1347,6 @@
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "postedAt": 1797561618000
-    },
-    {
-      "id": "remoteok-1139116",
-      "title": "Senior Software Engineer AI Enablement",
-      "company": "NinjaOne",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797552040000
-    },
-    {
-      "id": "remoteok-1139103",
-      "title": "OpenShift Sales Specialist",
-      "company": "Red Hat",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797510008000
     },
     {
       "id": "remotive-2069746",
