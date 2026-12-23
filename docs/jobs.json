@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-22T20:56:29.353Z",
+  "generatedAt": "2026-12-23T01:01:25.531Z",
   "scope": "IT/tech roles only, filtered by title+tags keyword match",
   "sources": {
-    "remoteok": 44,
+    "remoteok": 45,
     "remotive": 6,
     "jobicy": 45,
-    "arbeitnow": 14
+    "arbeitnow": 11
   },
-  "count": 109,
+  "count": 107,
   "jobs": [
+    {
+      "id": "arbeitnow-ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
+      "title": "AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide",
+      "company": "Tether Operations Limited",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797975093000
+    },
+    {
+      "id": "arbeitnow-remote-sap-integration-consultant-m-files-sap-connector-emea-fin-swe-nor-ger-uk-germany-401632",
+      "title": "SAP Integration Consultant - M-Files SAP Connector | EMEA (FIN/SWE/NOR/GER/UK)",
+      "company": "M Files",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/m-files/remote-sap-integration-consultant-m-files-sap-connector-emea-fin-swe-nor-ger-uk-germany-401632",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": null,
+      "salaryMax": null,
+      "postedAt": 1797974415000
+    },
     {
       "id": "arbeitnow-remote-senior-network-engineer-bonn-425082",
       "title": "Senior Network Engineer (m/w/d)",
@@ -56,30 +80,6 @@
       "salaryMin": null,
       "salaryMax": null,
       "postedAt": 1797964290000
-    },
-    {
-      "id": "arbeitnow-senior-product-engineer-berlin-374719",
-      "title": "Senior Product Engineer",
-      "company": "sustaind GmbH",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797949836000
-    },
-    {
-      "id": "arbeitnow-senior-devops-engineer-berlin-487024",
-      "title": "Senior DevOps Engineer",
-      "company": "sustaind GmbH",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797949835000
     },
     {
       "id": "arbeitnow-remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
@@ -691,18 +691,6 @@
       "postedAt": 1797923039000
     },
     {
-      "id": "arbeitnow-remote-1270-devsecops-engineer-english-and-french-france-189347",
-      "title": "1270 | DevSecOps Engineer (English and French)",
-      "company": "Intetics 2",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1270-devsecops-engineer-english-and-french-france-189347",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797906008000
-    },
-    {
       "id": "arbeitnow-senior-community-marketing-manager-with-tech-background-remote-netherlands-262055",
       "title": "Senior Community Marketing Manager (with Tech Background) | Remote",
       "company": "360Dialog Gmbh",
@@ -727,17 +715,121 @@
       "postedAt": 1797902416000
     },
     {
-      "id": "remoteok-1139374",
-      "title": "Manager, Customer Reliability Engineering",
-      "company": "Vultr",
+      "id": "remoteok-1139391",
+      "title": "Staff Software Engineer - Procurement Integrations",
+      "company": "agiloft",
       "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-customer-reliability-engineering-vultr-1139374",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
       "setup": "wfh",
       "location": "Remote — check the listing for PH eligibility",
       "salaryMin": 0,
       "salaryMax": 0,
       "salaryCurrency": "USD",
-      "postedAt": 1797883207000
+      "postedAt": 1797901207000
+    },
+    {
+      "id": "remoteok-1139390",
+      "title": "Product Solutions Architect - Events Management",
+      "company": "Veeva Systems",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797900007000
+    },
+    {
+      "id": "remoteok-1139389",
+      "title": "Incident and Security Operations Lead",
+      "company": "Xsolla",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 110000,
+      "salaryMax": 130000,
+      "salaryCurrency": "USD",
+      "postedAt": 1797898806000
+    },
+    {
+      "id": "remoteok-1139386",
+      "title": "Salesforce Administrator",
+      "company": "Absorb",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797897614000
+    },
+    {
+      "id": "remoteok-1139382",
+      "title": "DevOps Engineer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797892807000
+    },
+    {
+      "id": "remoteok-1139381",
+      "title": "AWS Developer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "postedAt": 1797891607000
+    },
+    {
+      "id": "remoteok-1139380",
+      "title": "Pega Developer  (Remote Opportunity)",
+      "company": "Mind Computing",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 125000,
+      "salaryMax": 135000,
+      "salaryCurrency": "USD",
+      "postedAt": 1797890407000
+    },
+    {
+      "id": "remoteok-1139378",
+      "title": "Quality Engineer II",
+      "company": "AllTrails",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 110000,
+      "salaryMax": 135000,
+      "salaryCurrency": "USD",
+      "postedAt": 1797888016000
+    },
+    {
+      "id": "remoteok-1139377",
+      "title": "Software Delivery Manager",
+      "company": "Think Ahead",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
+      "setup": "wfh",
+      "location": "Remote — check the listing for PH eligibility",
+      "salaryMin": 110000,
+      "salaryMax": 150000,
+      "salaryCurrency": "USD",
+      "postedAt": 1797886807000
     },
     {
       "id": "arbeitnow-senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
@@ -750,30 +842,6 @@
       "salaryMin": null,
       "salaryMax": null,
       "postedAt": 1797879643000
-    },
-    {
-      "id": "arbeitnow-professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
-      "company": "IQ Plus AG",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797877857000
-    },
-    {
-      "id": "arbeitnow-senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
-      "title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
-      "company": "IQ Plus AG",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": null,
-      "salaryMax": null,
-      "postedAt": 1797877857000
     },
     {
       "id": "remoteok-1139369",
@@ -1256,97 +1324,6 @@
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "postedAt": 1797579606000
-    },
-    {
-      "id": "remoteok-1139194",
-      "title": "Licensing Coordinator (Contractor)",
-      "company": "Duolingo",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797574807000
-    },
-    {
-      "id": "remoteok-1139156",
-      "title": "Solutions Architect - United Kingdom",
-      "company": "ClickHouse",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797568806000
-    },
-    {
-      "id": "remoteok-1139144",
-      "title": "Commercial Solutions Architect - United Kingdom",
-      "company": "ClickHouse",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797567606000
-    },
-    {
-      "id": "remoteok-1139138",
-      "title": "Solutions Architect - Sweden",
-      "company": "ClickHouse",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797566406000
-    },
-    {
-      "id": "remoteok-1139129",
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-      "company": "GitLab",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797564006000
-    },
-    {
-      "id": "remoteok-1139128",
-      "title": "Engineering Manager, Architecture Engineering",
-      "company": "GitLab",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797562807000
-    },
-    {
-      "id": "remoteok-1139127",
-      "title": "Director, Data Science",
-      "company": "Calm.com",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127",
-      "setup": "wfh",
-      "location": "Remote — check the listing for PH eligibility",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "postedAt": 1797561618000
     },
     {
       "id": "remotive-2069746",
